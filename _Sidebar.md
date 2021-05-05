@@ -1,0 +1,38 @@
+<details>
+<summary>Types</summary>
+
+  - [FeliCaPollingResponse](./FeliCaPollingResponse)
+  - [FeliCaRequestSpecificationVersionResponse](./FeliCaRequestSpecificationVersionResponse)
+  - [FeliCaRequsetServiceV2Response](./FeliCaRequsetServiceV2Response)
+  - [FeliCaStatusFlag](./FeliCaStatusFlag)
+  - [ISO15693MultipleBlockSecurityStatus](./ISO15693MultipleBlockSecurityStatus)
+  - [ISO15693RequestFlag](./ISO15693RequestFlag)
+  - [ISO15693ResponseFlag](./ISO15693ResponseFlag)
+  - [ISO15693SystemInfo](./ISO15693SystemInfo)
+  - [ReaderError](./ReaderError)
+  - [ReaderError.Code](./ReaderError.Code)
+
+</details>
+
+<details>
+<summary>Global Typealiases</summary>
+
+  - [FeliCaEncryptionId](./FeliCaEncryptionId)
+
+</details>
+
+<details>
+<summary>Global Variables</summary>
+
+  - [ErrorDomain](./ErrorDomain)
+  - [ISO15693TagResponseErrorKey](./ISO15693TagResponseErrorKey)
+  - [TagResponseUnexpectedLengthErrorKey](./TagResponseUnexpectedLengthErrorKey)
+
+</details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [FeliCaEncryptionId](./FeliCaEncryptionId)
+
+</details>

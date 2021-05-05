@@ -1,1 +1,36 @@
-Welcome to the TRETNFCKit wiki!
+# Types
+
+  - [ReaderError.Code](./ReaderError_Code)
+  - [FeliCaPollingResponse](./FeliCaPollingResponse):
+    Response from Polling command.
+  - [FeliCaRequestSpecificationVersionResponse](./FeliCaRequestSpecificationVersionResponse):
+    Response from Request Specification Version command.
+  - [FeliCaRequsetServiceV2Response](./FeliCaRequsetServiceV2Response):
+    Response from Request Service V2 command.
+  - [FeliCaStatusFlag](./FeliCaStatusFlag):
+    Response status flags.
+  - [ISO15693MultipleBlockSecurityStatus](./ISO15693MultipleBlockSecurityStatus):
+    Response of Get Multiple Block Security Status command.
+  - [ISO15693RequestFlag](./ISO15693RequestFlag)
+  - [ISO15693ResponseFlag](./ISO15693ResponseFlag)
+  - [ISO15693SystemInfo](./ISO15693SystemInfo):
+    Response of Get System Info commnad.
+  - [ReaderError](./ReaderError):
+    Possible errors returned by NFCKit and CoreNFC framework reader session.
+
+# Global Typealiases
+
+  - [FeliCaEncryptionId](./FeliCaEncryptionId):
+    Encryption Identifier parameter in response of Request Service V2.
+
+# Global Variables
+
+  - [ErrorDomain](./ErrorDomain)
+  - [ISO15693TagResponseErrorKey](./ISO15693TagResponseErrorKey):
+    Key in NSError userInfo dictionary.  The corresponding value is the NSUInteger error code from tag's response. Refer to ISO15693 specification for the error code values.
+  - [TagResponseUnexpectedLengthErrorKey](./TagResponseUnexpectedLengthErrorKey):
+    Key in NSError userInfo dictionary.  Presence of this key indicates the received response packet length is invalid.
+
+# Extensions
+
+  - [FeliCaEncryptionId](./FeliCaEncryptionId)
