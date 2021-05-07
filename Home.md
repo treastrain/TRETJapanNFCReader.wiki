@@ -2,6 +2,7 @@
 
   - [NFCReaderSession](./NFCReaderSession):
     The abstract base class that represents a reader session for detecting NFC tags.
+  - [NFCTagReaderSession](./NFCTagReaderSession)
   - [ReaderError.Code](./ReaderError_Code)
   - [FeliCaPollingResponse](./FeliCaPollingResponse):
     Response from Polling command.
@@ -17,6 +18,8 @@
   - [ISO15693ResponseFlag](./ISO15693ResponseFlag)
   - [ISO15693SystemInfo](./ISO15693SystemInfo):
     Response of Get System Info commnad.
+  - [NFCTagReaderSession.PollingOption](./NFCTagReaderSession_PollingOption):
+    Options that determine the type of tags that a reader session should detect during a polling sequence.
   - [ReaderError](./ReaderError):
     Possible errors returned by NFCKit and CoreNFC framework reader session.
 
@@ -24,6 +27,7 @@
 
   - [NFCReaderSessionProtocol](./NFCReaderSessionProtocol):
     A general interface for interacting with a reader session.
+  - [NFCTagReaderSessionDelegate](./NFCTagReaderSessionDelegate)
 
 # Global Typealiases
 

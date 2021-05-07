@@ -3,10 +3,22 @@
 A general interface for interacting with a reader session.
 
 ``` swift
-public protocol NFCReaderSessionProtocol 
+public protocol NFCReaderSessionProtocol: AnyObject 
 ```
 
+## Inheritance
+
+`AnyObject`
+
 ## Requirements
+
+### sessionQueue
+
+The queue on which the reader session delegate callbacks and completion block handlers are dispatched.
+
+``` swift
+var sessionQueue: DispatchQueue 
+```
 
 ### isReady
 
