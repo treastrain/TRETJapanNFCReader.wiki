@@ -74,18 +74,39 @@ public func invalidate(errorMessage: String? = nil)
 
 ### `tagReaderSessionDidBecomeActive(_:)`
 
+<dl>
+<dt><code>os(iOS) && !targetEnvironment(macCatalyst)</code></dt>
+<dd>
+
 ``` swift
 public func tagReaderSessionDidBecomeActive(_ session: CoreNFC.NFCTagReaderSession) 
 ```
 
+</dd>
+</dl>
+
 ### `tagReaderSession(_:didInvalidateWithError:)`
+
+<dl>
+<dt><code>os(iOS) && !targetEnvironment(macCatalyst)</code></dt>
+<dd>
 
 ``` swift
 public func tagReaderSession(_ session: CoreNFC.NFCTagReaderSession, didInvalidateWithError error: Error) 
 ```
 
+</dd>
+</dl>
+
 ### `tagReaderSession(_:didDetect:)`
+
+<dl>
+<dt><code>os(iOS) && !targetEnvironment(macCatalyst)</code></dt>
+<dd>
 
 ``` swift
 public func tagReaderSession(_ session: CoreNFC.NFCTagReaderSession, didDetect tags: [NFCTag]) 
 ```
+
+</dd>
+</dl>
