@@ -15,6 +15,13 @@
 </details>
 
 <details>
+<summary>Protocols</summary>
+
+  - [NFCReaderSessionProtocol](./NFCReaderSessionProtocol)
+
+</details>
+
+<details>
 <summary>Global Typealiases</summary>
 
   - [FeliCaEncryptionId](./FeliCaEncryptionId)

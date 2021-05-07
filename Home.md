@@ -18,6 +18,11 @@
   - [ReaderError](./ReaderError):
     Possible errors returned by NFCKit and CoreNFC framework reader session.
 
+# Protocols
+
+  - [NFCReaderSessionProtocol](./NFCReaderSessionProtocol):
+    A general interface for interacting with a reader session.
+
 # Global Typealiases
 
   - [FeliCaEncryptionId](./FeliCaEncryptionId):
