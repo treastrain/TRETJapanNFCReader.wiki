@@ -1,5 +1,7 @@
 # Types
 
+  - [NFCReaderSession](./NFCReaderSession):
+    The abstract base class that represents a reader session for detecting NFC tags.
   - [ReaderError.Code](./ReaderError_Code)
   - [FeliCaPollingResponse](./FeliCaPollingResponse):
     Response from Polling command.

@@ -9,6 +9,7 @@
   - [ISO15693RequestFlag](./ISO15693RequestFlag)
   - [ISO15693ResponseFlag](./ISO15693ResponseFlag)
   - [ISO15693SystemInfo](./ISO15693SystemInfo)
+  - [NFCReaderSession](./NFCReaderSession)
   - [ReaderError](./ReaderError)
   - [ReaderError.Code](./ReaderError.Code)
 
