@@ -1,5 +1,7 @@
 # NFCTagReaderSession
 
+A reader session for detecting ISO7816, ISO15693, FeliCa, and MIFARE tags.
+
 ``` swift
 open class NFCTagReaderSession: NSObject, NFCReaderSessionProtocol 
 ```
