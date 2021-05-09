@@ -10,6 +10,7 @@
   - [ISO15693ResponseFlag](./ISO15693ResponseFlag)
   - [ISO15693SystemInfo](./ISO15693SystemInfo)
   - [NFCReaderSession](./NFCReaderSession)
+  - [NFCTag](./NFCTag)
   - [NFCTagReaderSession](./NFCTagReaderSession)
   - [NFCTagReaderSession.PollingOption](./NFCTagReaderSession.PollingOption)
   - [ReaderError](./ReaderError)

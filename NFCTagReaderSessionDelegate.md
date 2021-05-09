@@ -1,5 +1,7 @@
 # NFCTagReaderSessionDelegate
 
+Tag reader session delegate.
+
 ``` swift
 public protocol NFCTagReaderSessionDelegate: AnyObject 
 ```
@@ -29,7 +31,7 @@ The reader session calls this method after the device begins scanning for new ta
 Tells the delegate that the session detected NFC tags.
 
 ``` swift
-func tagReaderSession(_ session: NFCTagReaderSession, didDetect tags: [Any/*NFCTag*/])
+func tagReaderSession(_ session: NFCTagReaderSession, didDetect tags: [NFCTag])
 ```
 
 The polling options specified when creating an `NFCTagReaderSession` object determine the types of tags that the session can detect.

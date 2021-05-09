@@ -105,7 +105,7 @@ public func tagReaderSession(_ session: CoreNFC.NFCTagReaderSession, didInvalida
 <dd>
 
 ``` swift
-public func tagReaderSession(_ session: CoreNFC.NFCTagReaderSession, didDetect tags: [NFCTag]) 
+public func tagReaderSession(_ session: CoreNFC.NFCTagReaderSession, didDetect tags: [CoreNFC.NFCTag]) 
 ```
 
 </dd>
