@@ -7,6 +7,7 @@
   - [FeliCaRequestSpecificationVersionResponse](./FeliCaRequestSpecificationVersionResponse)
   - [FeliCaRequsetServiceV2Response](./FeliCaRequsetServiceV2Response)
   - [FeliCaStatusFlag](./FeliCaStatusFlag)
+  - [FeliCaTag](./FeliCaTag)
   - [ISO15693MultipleBlockSecurityStatus](./ISO15693MultipleBlockSecurityStatus)
   - [ISO15693RequestFlag](./ISO15693RequestFlag)
   - [ISO15693ResponseFlag](./ISO15693ResponseFlag)

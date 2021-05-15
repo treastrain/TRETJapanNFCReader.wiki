@@ -29,7 +29,7 @@ public enum NFCTag
 FeliCa tag.
 
 ``` swift
-case feliCa
+case feliCa(FeliCaTag)
 ```
 
 ### `iso7816`

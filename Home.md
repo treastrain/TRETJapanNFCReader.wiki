@@ -19,6 +19,8 @@
     Response from Request Service V2 command.
   - [FeliCaStatusFlag](./FeliCaStatusFlag):
     Response status flags.
+  - [FeliCaTag](./FeliCaTag):
+    An interface for interacting with a FeliCa™ tag.
   - [ISO15693MultipleBlockSecurityStatus](./ISO15693MultipleBlockSecurityStatus):
     Response of Get Multiple Block Security Status command.
   - [ISO15693RequestFlag](./ISO15693RequestFlag)
