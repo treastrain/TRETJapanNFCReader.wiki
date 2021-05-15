@@ -4,6 +4,10 @@
     The abstract base class that represents a reader session for detecting NFC tags.
   - [NFCTagReaderSession](./NFCTagReaderSession):
     A reader session for detecting ISO7816, ISO15693, FeliCa, and MIFARE tags.
+  - [FeliCaPollingRequestCode](./FeliCaPollingRequestCode):
+    Request code parameter for the polling command.
+  - [FeliCaPollingTimeSlot](./FeliCaPollingTimeSlot):
+    Time slot parameter for the polling command.
   - [NFCTag](./NFCTag):
     An object that represents an NFC tag object.
   - [ReaderError.Code](./ReaderError_Code)

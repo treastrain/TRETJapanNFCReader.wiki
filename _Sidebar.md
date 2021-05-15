@@ -1,7 +1,9 @@
 <details>
 <summary>Types</summary>
 
+  - [FeliCaPollingRequestCode](./FeliCaPollingRequestCode)
   - [FeliCaPollingResponse](./FeliCaPollingResponse)
+  - [FeliCaPollingTimeSlot](./FeliCaPollingTimeSlot)
   - [FeliCaRequestSpecificationVersionResponse](./FeliCaRequestSpecificationVersionResponse)
   - [FeliCaRequsetServiceV2Response](./FeliCaRequsetServiceV2Response)
   - [FeliCaStatusFlag](./FeliCaStatusFlag)
