@@ -45,11 +45,7 @@ FeliCa is a trademark of Sony Corporation.
 Sends the Polling command as defined by FeliCa card specification to the tag.
 
 ``` swift
-@available(iOS 13.0, *)
-    @available(watchOS, unavailable)
-    @available(tvOS, unavailable)
-    @available(macOS, unavailable)
-    @available(macCatalyst, unavailable)
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
     public func polling(systemCode: Data, requestCode: FeliCaPollingRequestCode, timeSlot: FeliCaPollingTimeSlot, resultHandler: @escaping (Result<FeliCaPollingResponse, Error>) -> Void) 
 ```
 
