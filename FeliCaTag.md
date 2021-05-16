@@ -65,6 +65,28 @@ System code must be one of the provided values in the "com.apple.developer.nfc.r
     public func polling(systemCode: Data, requestCode: FeliCaPollingRequestCode, timeSlot: FeliCaPollingTimeSlot, completionHandler: @escaping (Data, Data, Error?) -> Void) 
 ```
 
+### `requestResponse(resultHandler:)`
+
+Sends the Request Response command, as defined by the FeliCa card specification, to the tag.
+
+``` swift
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func requestResponse(resultHandler: @escaping (Result<Int, Error>) -> Void) 
+```
+
+Request Response command defined by FeliCa card specification. Refer to the FeliCa specification for details.
+
+#### Parameters
+
+  - resultHandler: Returns the mode as Int or a `NFCErrorDomain` error when the operation is completed. Valid mode value ranges from 0 to 3 inclusively.
+
+### `requestResponse(completionHandler:)`
+
+``` swift
+@available(*, unavailable, message: "Use the one using resultHander.")
+    public func requestResponse(completionHandler: @escaping (Int, Error?) -> Void) 
+```
+
 ### `requestService(nodeCodeList:resultHandler:)`
 
 Sends the Request Service command, as defined by the FeliCa card specification, to the tag.
@@ -109,27 +131,6 @@ Request Service V2 command defined by FeliCa card specification. Refer to the Fe
 ``` swift
 @available(*, unavailable, message: "Use the one using resultHander.")
     public func requestServiceV2(nodeCodeList: [Data], completionHandler: @escaping (Int, Int, FeliCaEncryptionId, [Data], [Data], Error?) -> Void) 
-```
-
-### `requestResponse(resultHandler:)`
-
-Sends the Request Response command, as defined by the FeliCa card specification, to the tag.
-
-``` swift
-public func requestResponse(resultHandler: @escaping (Result<Int, Error>) -> Void) 
-```
-
-Request Response command defined by FeliCa card specification. Refer to the FeliCa specification for details.
-
-#### Parameters
-
-  - resultHandler: Returns the mode as Int or a `NFCErrorDomain` error when the operation is completed. Valid mode value ranges from 0 to 3 inclusively.
-
-### `requestResponse(completionHandler:)`
-
-``` swift
-@available(*, unavailable, message: "Use the one using resultHander.")
-    public func requestResponse(completionHandler: @escaping (Int, Error?) -> Void) 
 ```
 
 ### `readWithoutEncryption(serviceCodeList:blockList:resultHandler:)`
