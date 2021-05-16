@@ -65,6 +65,55 @@ System code must be one of the provided values in the "com.apple.developer.nfc.r
     public func polling(systemCode: Data, requestCode: FeliCaPollingRequestCode, timeSlot: FeliCaPollingTimeSlot, completionHandler: @escaping (Data, Data, Error?) -> Void) 
 ```
 
+### `readWithoutEncryption(serviceCodeList:blockList:resultHandler:)`
+
+Sends the Read Without Encryption command, as defined by the FeliCa card specification, to the tag.
+
+``` swift
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func readWithoutEncryption(serviceCodeList: [Data], blockList: [Data], resultHandler: @escaping (Result<(FeliCaStatusFlag, [Data]), Error>) -> Void) 
+```
+
+Read Without Encrypton command defined by FeliCa card specification. Refer to the FeliCa specification for details.
+
+#### Parameters
+
+  - serviceCodeList: Service Code list represented in an array of Data objects. Number of nodes specified should be between 1 to 16 inclusive. Each service code should be 2 bytes stored in Little Endian format.
+  - blockList: Block List represent in an array of Data objects. 2-Byte or 3-Byte block list element is supported.
+  - resultHandler: Completion handler called when the operation is completed. Valid read data blocks (block length of 16 bytes) are returned in an array of Data objects when Status Flag 1 equals zero.
+
+### `readWithoutEncryption(serviceCodeList:blockList:completionHandler:)`
+
+``` swift
+@available(*, unavailable, message: "Use the one using resultHander.")
+    public func readWithoutEncryption(serviceCodeList: [Data], blockList: [Data], completionHandler: @escaping (Int, Int, [Data], Error?) -> Void) 
+```
+
+### `writeWithoutEncryption(serviceCodeList:blockList:blockData:resultHandler:)`
+
+Sends the Write Without Encryption command, as defined by the FeliCa card specification, to the tag.
+
+``` swift
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func writeWithoutEncryption(serviceCodeList: [Data], blockList: [Data], blockData: [Data], resultHandler: @escaping (Result<FeliCaStatusFlag, Error>) -> Void) 
+```
+
+Write Without Encrypton command defined by FeliCa card specification. Refer to the FeliCa specification for details.
+
+#### Parameters
+
+  - serviceCodeList: Service Code list represented in an array of Data objects. Number of nodes specified should be between 1 to 16 inclusive. Each service code should be 2 bytes stored in Little Endian format.
+  - blockList: Block List represent in an array of Data objects. Total blockList items and blockData items should match. 2-Byte or 3-Byte block list element is supported.
+  - blockData: Block data represent in an array of Data objects. Total blockList items and blockData items should match. Data block should be 16 bytes in length.
+  - resultHandler: Returns `NFCFeliCaStatusFlag` or a `NFCErrorDomain` error when operation is completed.
+
+### `writeWithoutEncryption(serviceCodeList:blockList:blockData:completionHandler:)`
+
+``` swift
+@available(*, unavailable, message: "Use the one using resultHander.")
+    public func writeWithoutEncryption(serviceCodeList: [Data], blockList: [Data], blockData: [Data], completionHandler: @escaping (Int, Int, Error?) -> Void) 
+```
+
 ### `requestResponse(resultHandler:)`
 
 Sends the Request Response command, as defined by the FeliCa card specification, to the tag.
@@ -131,53 +180,6 @@ Request Service V2 command defined by FeliCa card specification. Refer to the Fe
 ``` swift
 @available(*, unavailable, message: "Use the one using resultHander.")
     public func requestServiceV2(nodeCodeList: [Data], completionHandler: @escaping (Int, Int, FeliCaEncryptionId, [Data], [Data], Error?) -> Void) 
-```
-
-### `readWithoutEncryption(serviceCodeList:blockList:resultHandler:)`
-
-Sends the Read Without Encryption command, as defined by the FeliCa card specification, to the tag.
-
-``` swift
-public func readWithoutEncryption(serviceCodeList: [Data], blockList: [Data], resultHandler: @escaping (Result<(FeliCaStatusFlag, [Data]), Error>) -> Void) 
-```
-
-Read Without Encrypton command defined by FeliCa card specification. Refer to the FeliCa specification for details.
-
-#### Parameters
-
-  - serviceCodeList: Service Code list represented in an array of Data objects. Number of nodes specified should be between 1 to 16 inclusive. Each service code should be 2 bytes stored in Little Endian format.
-  - blockList: Block List represent in an array of Data objects. 2-Byte or 3-Byte block list element is supported.
-  - resultHandler: Completion handler called when the operation is completed. Valid read data blocks (block length of 16 bytes) are returned in an array of Data objects when Status Flag 1 equals zero.
-
-### `readWithoutEncryption(serviceCodeList:blockList:completionHandler:)`
-
-``` swift
-@available(*, unavailable, message: "Use the one using resultHander.")
-    public func readWithoutEncryption(serviceCodeList: [Data], blockList: [Data], completionHandler: @escaping (Int, Int, [Data], Error?) -> Void) 
-```
-
-### `writeWithoutEncryption(serviceCodeList:blockList:blockData:resultHandler:)`
-
-Sends the Write Without Encryption command, as defined by the FeliCa card specification, to the tag.
-
-``` swift
-public func writeWithoutEncryption(serviceCodeList: [Data], blockList: [Data], blockData: [Data], resultHandler: @escaping (Result<FeliCaStatusFlag, Error>) -> Void) 
-```
-
-Write Without Encrypton command defined by FeliCa card specification. Refer to the FeliCa specification for details.
-
-#### Parameters
-
-  - serviceCodeList: Service Code list represented in an array of Data objects. Number of nodes specified should be between 1 to 16 inclusive. Each service code should be 2 bytes stored in Little Endian format.
-  - blockList: Block List represent in an array of Data objects. Total blockList items and blockData items should match. 2-Byte or 3-Byte block list element is supported.
-  - blockData: Block data represent in an array of Data objects. Total blockList items and blockData items should match. Data block should be 16 bytes in length.
-  - resultHandler: Returns `NFCFeliCaStatusFlag` or a `NFCErrorDomain` error when operation is completed.
-
-### `writeWithoutEncryption(serviceCodeList:blockList:blockData:completionHandler:)`
-
-``` swift
-@available(*, unavailable, message: "Use the one using resultHander.")
-    public func writeWithoutEncryption(serviceCodeList: [Data], blockList: [Data], blockData: [Data], completionHandler: @escaping (Int, Int, Error?) -> Void) 
 ```
 
 ### `requestSystemCode(resultHandler:)`
