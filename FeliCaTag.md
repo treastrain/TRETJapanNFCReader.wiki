@@ -182,6 +182,28 @@ Request Service V2 command defined by FeliCa card specification. Refer to the Fe
     public func requestServiceV2(nodeCodeList: [Data], completionHandler: @escaping (Int, Int, FeliCaEncryptionId, [Data], [Data], Error?) -> Void) 
 ```
 
+### `requestSpecificationVersion(resultHandler:)`
+
+Sends the Request Specification Version command, as defined by the FeliCa card specification, to the tag.
+
+``` swift
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func requestSpecificationVersion(resultHandler: @escaping (Result<FeliCaRequestSpecificationVersionResponse, Error>) -> Void) 
+```
+
+Request Specification Verison command defined by FeliCa card specification. This command supports response format version `00`h. Refer to the FeliCa specification for details.
+
+#### Parameters
+
+  - resultHandler: Returns `NFCFeliCaRequestSpecificationVersionResponse` or a `NFCErrorDomain` error when the operation is completed. `basicVersion` and `optionVersion` may be nil depending on the Status Flag 1 value and if the tag supports AES/DES.
+
+### `requestSpecificationVersion(completionHandler:)`
+
+``` swift
+@available(*, unavailable, message: "Use the one using resultHander.")
+    public func requestSpecificationVersion(completionHandler: @escaping (Int, Int, Data, Data, Error?) -> Void) 
+```
+
 ### `requestSystemCode(resultHandler:)`
 
 Sends the Request System Code command, as defined by the FeliCa card specification, to the tag.
@@ -202,27 +224,6 @@ Request System Code command defined by FeliCa card specification. Refer to the F
 ``` swift
 @available(*, unavailable, message: "Use the one using resultHander.")
     public func requestSystemCode(completionHandler: @escaping ([Data], Error?) -> Void) 
-```
-
-### `requestSpecificationVersion(resultHandler:)`
-
-Sends the Request Specification Version command, as defined by the FeliCa card specification, to the tag.
-
-``` swift
-public func requestSpecificationVersion(resultHandler: @escaping (Result<FeliCaRequestSpecificationVersionResponse, Error>) -> Void) 
-```
-
-Request Specification Verison command defined by FeliCa card specification. This command supports response format version `00`h. Refer to the FeliCa specification for details.
-
-#### Parameters
-
-  - resultHandler: Returns `NFCFeliCaRequestSpecificationVersionResponse` or a `NFCErrorDomain` error when the operation is completed. `basicVersion` and `optionVersion` may be nil depending on the Status Flag 1 value and if the tag supports AES/DES.
-
-### `requestSpecificationVersion(completionHandler:)`
-
-``` swift
-@available(*, unavailable, message: "Use the one using resultHander.")
-    public func requestSpecificationVersion(completionHandler: @escaping (Int, Int, Data, Data, Error?) -> Void) 
 ```
 
 ### `resetMode(resultHandler:)`
