@@ -187,7 +187,8 @@ Request Service V2 command defined by FeliCa card specification. Refer to the Fe
 Sends the Request System Code command, as defined by the FeliCa card specification, to the tag.
 
 ``` swift
-public func requestSystemCode(resultHandler: @escaping (Result<[Data], Error>) -> Void) 
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func requestSystemCode(resultHandler: @escaping (Result<[Data], Error>) -> Void) 
 ```
 
 Request System Code command defined by FeliCa card specification. Refer to the FeliCa specification for details.
