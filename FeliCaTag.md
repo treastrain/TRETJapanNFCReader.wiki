@@ -70,7 +70,8 @@ System code must be one of the provided values in the "com.apple.developer.nfc.r
 Sends the Request Service command, as defined by the FeliCa card specification, to the tag.
 
 ``` swift
-public func requestService(nodeCodeList: [Data], resultHandler: @escaping (Result<[Data], Error>) -> Void) 
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func requestService(nodeCodeList: [Data], resultHandler: @escaping (Result<[Data], Error>) -> Void) 
 ```
 
 Request Service command defined by FeliCa card specification. Refer to the FeliCa specification for details.
@@ -92,7 +93,8 @@ Request Service command defined by FeliCa card specification. Refer to the FeliC
 Sends the Request Service V2 command, as defined by the FeliCa card specification, to the tag.
 
 ``` swift
-public func requestServiceV2(nodeCodeList: [Data], resultHandler: @escaping (Result<FeliCaRequsetServiceV2Response, Error>) -> Void) 
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func requestServiceV2(nodeCodeList: [Data], resultHandler: @escaping (Result<FeliCaRequsetServiceV2Response, Error>) -> Void) 
 ```
 
 Request Service V2 command defined by FeliCa card specification. Refer to the FeliCa specification for details.
