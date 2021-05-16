@@ -231,7 +231,8 @@ Request System Code command defined by FeliCa card specification. Refer to the F
 Sends the Reset Mode command, as defined by the FeliCa card specification, to the tag.
 
 ``` swift
-public func resetMode(resultHandler: @escaping (Result<FeliCaStatusFlag, Error>) -> Void) 
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func resetMode(resultHandler: @escaping (Result<FeliCaStatusFlag, Error>) -> Void) 
 ```
 
 Reset Mode command defined by FeliCa card specification. Refer to the FeliCa specification for details.
@@ -252,7 +253,8 @@ Reset Mode command defined by FeliCa card specification. Refer to the FeliCa spe
 Sends the FeliCa command packet data to the tag.
 
 ``` swift
-public func sendFeliCaCommand(commandPacket: Data, resultHandler: @escaping (Result<Data, Error>) -> Void) 
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
+    public func sendFeliCaCommand(commandPacket: Data, resultHandler: @escaping (Result<Data, Error>) -> Void) 
 ```
 
 Transmission of FeliCa Command Packet Data at the applicaiton layer. Refer to the FeliCa specification for details. Manufacturer ID (IDm) of the currently selected system can be read from the currentIDm property.
