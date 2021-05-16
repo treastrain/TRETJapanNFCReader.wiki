@@ -8,9 +8,15 @@
     Request code parameter for the polling command.
   - [FeliCaPollingTimeSlot](./FeliCaPollingTimeSlot):
     Time slot parameter for the polling command.
+  - [NDEFPayload.TypeNameFormat](./NDEFPayload_TypeNameFormat):
+    The Type Name Format values that specify the content type for the payload data in an NFC NDEF message.
+  - [NDEFStatus](./NDEFStatus):
+    Constants that indicate status for an NDEF tag.
   - [NFCTag](./NFCTag):
     An object that represents an NFC tag object.
   - [ReaderError.Code](./ReaderError_Code)
+  - [NDEFMessage](./NDEFMessage)
+  - [NDEFPayload](./NDEFPayload)
   - [FeliCaPollingResponse](./FeliCaPollingResponse):
     Response from Polling command.
   - [FeliCaRequestSpecificationVersionResponse](./FeliCaRequestSpecificationVersionResponse):
@@ -34,6 +40,7 @@
 
 # Protocols
 
+  - [NDEFTagProtocol](./NDEFTagProtocol)
   - [NFCReaderSessionProtocol](./NFCReaderSessionProtocol):
     A general interface for interacting with a reader session.
   - [NFCTagReaderSessionDelegate](./NFCTagReaderSessionDelegate):
