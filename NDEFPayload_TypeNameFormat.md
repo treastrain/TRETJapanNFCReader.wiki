@@ -10,6 +10,21 @@ public enum TypeNameFormat: UInt8
 
 `UInt8`
 
+## Initializers
+
+### `init?(from:)`
+
+<dl>
+<dt><code>os(iOS) && !targetEnvironment(macCatalyst)</code></dt>
+<dd>
+
+``` swift
+public init?(from coreNFCInstance: CoreNFC.NFCTypeNameFormat) 
+```
+
+</dd>
+</dl>
+
 ## Enumeration Cases
 
 ### `empty`

@@ -16,6 +16,8 @@
   - [NDEFPayload](./NDEFPayload)
   - [NDEFPayload.TypeNameFormat](./NDEFPayload.TypeNameFormat)
   - [NDEFStatus](./NDEFStatus)
+  - [NDEFStatus.CaseError](./NDEFStatus.CaseError)
+  - [NDEFTag](./NDEFTag)
   - [NFCReaderSession](./NFCReaderSession)
   - [NFCTag](./NFCTag)
   - [NFCTagReaderSession](./NFCTagReaderSession)
