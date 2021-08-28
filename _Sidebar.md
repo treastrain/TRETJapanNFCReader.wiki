@@ -12,12 +12,6 @@
   - [ISO15693RequestFlag](./ISO15693RequestFlag)
   - [ISO15693ResponseFlag](./ISO15693ResponseFlag)
   - [ISO15693SystemInfo](./ISO15693SystemInfo)
-  - [NDEFMessage](./NDEFMessage)
-  - [NDEFPayload](./NDEFPayload)
-  - [NDEFPayload.TypeNameFormat](./NDEFPayload.TypeNameFormat)
-  - [NDEFStatus](./NDEFStatus)
-  - [NDEFStatus.CaseError](./NDEFStatus.CaseError)
-  - [NDEFTag](./NDEFTag)
   - [NFCReaderSession](./NFCReaderSession)
   - [NFCTag](./NFCTag)
   - [NFCTagReaderSession](./NFCTagReaderSession)
@@ -30,7 +24,6 @@
 <details>
 <summary>Protocols</summary>
 
-  - [NDEFTagProtocol](./NDEFTagProtocol)
   - [NFCReaderSessionProtocol](./NFCReaderSessionProtocol)
   - [NFCTagReaderSessionDelegate](./NFCTagReaderSessionDelegate)
 
