@@ -12,6 +12,8 @@ public struct NDEFTag
 
 ### `isAvailable`
 
+A Boolean value that determines whether the NDEF tag is available in the current reader session.
+
 ``` swift
 public var isAvailable: Bool 
 ```
@@ -20,17 +22,23 @@ public var isAvailable: Bool
 
 ### `queryNDEFStatus(resultHandler:)`
 
-<dl>
-<dt><code>os(iOS) && !targetEnvironment(macCatalyst)</code></dt>
-<dd>
+Asks the reader session for the NDEF support status of the tag.
 
 ``` swift
-@available(iOS 13.0, *)
+@available(iOS 13.0, *) @available(watchOS, unavailable) @available(tvOS, unavailable) @available(macOS, unavailable) @available(macCatalyst, unavailable)
     public func queryNDEFStatus(resultHandler: @escaping (Result<(NDEFStatus, Int), Error>) -> Void) 
 ```
 
-</dd>
-</dl>
+#### Parameters
+
+  - resultHandler: Returns `(NDEFStatus, Int)` or an `NSError` object if the query fails. `status` is the `NDEFStatus` of the tag. `capacity` indicates the maximum NDEF message size, in bytes, that you can store on the tag.
+
+### `queryNDEFStatus(completionHandler:)`
+
+``` swift
+@available(*, unavailable, message: "Not implemented. Use the one using resultHander.")
+    public func queryNDEFStatus(completionHandler: @escaping (NFCNDEFStatus, Int, Error?) -> Void) 
+```
 
 ### `readNDEF(resultHandler:)`
 
