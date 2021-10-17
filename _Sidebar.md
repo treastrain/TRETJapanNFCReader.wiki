@@ -1,7 +1,17 @@
 <details>
-<summary>Global Functions</summary>
+<summary>Types</summary>
 
-  - [connect(to:)](./connect\(to_\))
-  - [connect(to:resultHandler:)](./connect\(to_resultHandler_\))
+  - [InfoPlistChecker](./InfoPlistChecker)
+  - [JapanIndividualNumberCardItem](./JapanIndividualNumberCardItem)
+  - [JapanIndividualNumberCardReader](./JapanIndividualNumberCardReader)
+  - [NFCKitReaderConfiguration](./NFCKitReaderConfiguration)
+  - [NFCKitReaderError](./NFCKitReaderError)
+
+</details>
+
+<details>
+<summary>Protocols</summary>
+
+  - [JapanIndividualNumberCardReaderDelegate](./JapanIndividualNumberCardReaderDelegate)
 
 </details>
