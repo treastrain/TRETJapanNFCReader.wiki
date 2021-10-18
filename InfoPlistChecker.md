@@ -6,8 +6,8 @@ public enum InfoPlistChecker
 
 ## Methods
 
-### `check()`
+### `check(with:)`
 
 ``` swift
-public static func check() 
+public static func check(with requiredArrays: [(key: String, values: [String])]) -> Result<Void, InfoPlistCheckerError> 
 ```

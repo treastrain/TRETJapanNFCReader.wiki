@@ -2,6 +2,7 @@
 <summary>Types</summary>
 
   - [InfoPlistChecker](./InfoPlistChecker)
+  - [InfoPlistCheckerError](./InfoPlistCheckerError)
   - [JapanIndividualNumberCardItem](./JapanIndividualNumberCardItem)
   - [JapanIndividualNumberCardReader](./JapanIndividualNumberCardReader)
   - [NFCKitReaderConfiguration](./NFCKitReaderConfiguration)
