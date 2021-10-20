@@ -5,6 +5,7 @@
   - [InfoPlistCheckerError](./InfoPlistCheckerError)
   - [JapanIndividualNumberCardItem](./JapanIndividualNumberCardItem)
   - [JapanIndividualNumberCardReader](./JapanIndividualNumberCardReader)
+  - [NFCKitISO7816ApplicationIdentifiers](./NFCKitISO7816ApplicationIdentifiers)
   - [NFCKitReaderConfiguration](./NFCKitReaderConfiguration)
   - [NFCKitReaderError](./NFCKitReaderError)
 
