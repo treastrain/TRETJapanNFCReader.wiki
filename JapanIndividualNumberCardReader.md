@@ -1,18 +1,11 @@
 # JapanIndividualNumberCardReader
 
-<dl>
-<dt><code>os(iOS)</code></dt>
-<dd>
-
 A reader for detecting Japan Individual Number Card (個人番号カード、マイナンバーカード).
 
 ``` swift
 @available(iOS 13.0, *)
 open class JapanIndividualNumberCardReader: NSObject 
 ```
-
-</dd>
-</dl>
 
 ## Inheritance
 
@@ -21,10 +14,6 @@ open class JapanIndividualNumberCardReader: NSObject
 ## Initializers
 
 ### `init(configuration:delegate:queue:)`
-
-<dl>
-<dt><code>os(iOS)</code></dt>
-<dd>
 
 Creates the Japan Individual Number Card (個人番号カード、マイナンバーカード) reader.
 
@@ -38,20 +27,21 @@ public init(configuration: NFCKitReaderConfiguration, delegate: JapanIndividualN
   - delegate: An object that handles callbacks from the reader.
   - queue: A dispatch queue that the reader uses when making callbacks to the delegate. When queue is nil, the reader creates and uses a serial dispatch queue.
 
-</dd>
-</dl>
-
 ## Methods
 
-### `read(items:didBecomeActive:didInvalidateWithError:)`
+### `read(items:electronicCertificateForTheBearersSignaturePIN:electronicCertificateForUserIdentificationPIN:cardInfoInputSupportApplicationPIN:basicResidentRegistrationPIN:didBecomeActive:didInvalidateWithError:)`
 
 <dl>
 <dt><code>os(iOS)</code></dt>
 <dd>
 
 ``` swift
-open func read(
+func read(
         items: JapanIndividualNumberCardItem...,
+        electronicCertificateForTheBearersSignaturePIN: String = "",
+        electronicCertificateForUserIdentificationPIN: String = "",
+        cardInfoInputSupportApplicationPIN: String = "",
+        basicResidentRegistrationPIN: String = "",
         didBecomeActive: ((JapanIndividualNumberCardReader) -> Void)? = nil,
         didInvalidateWithError: ((JapanIndividualNumberCardReader, Error) -> Void)? = nil
     ) 
@@ -60,15 +50,19 @@ open func read(
 </dd>
 </dl>
 
-### `read(items:didBecomeActive:didInvalidateWithError:)`
+### `read(items:electronicCertificateForTheBearersSignaturePIN:electronicCertificateForUserIdentificationPIN:cardInfoInputSupportApplicationPIN:basicResidentRegistrationPIN:didBecomeActive:didInvalidateWithError:)`
 
 <dl>
 <dt><code>os(iOS)</code></dt>
 <dd>
 
 ``` swift
-open func read(
+func read(
         items: [JapanIndividualNumberCardItem],
+        electronicCertificateForTheBearersSignaturePIN: String = "",
+        electronicCertificateForUserIdentificationPIN: String = "",
+        cardInfoInputSupportApplicationPIN: String = "",
+        basicResidentRegistrationPIN: String = "",
         didBecomeActive: ((JapanIndividualNumberCardReader) -> Void)? = nil,
         didInvalidateWithError: ((JapanIndividualNumberCardReader, Error) -> Void)? = nil
     ) 

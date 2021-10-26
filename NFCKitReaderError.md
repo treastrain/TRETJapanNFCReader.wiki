@@ -25,3 +25,11 @@ Could not initialize the reader session due to unavailability of system memory r
 ``` swift
 case systemMemoryResourcesAreUnavailable
 ```
+
+### `notStartedScanBecausePINFormatInvalid`
+
+PIN が指定の形式を満たしていないため、スキャンを開始できません
+
+``` swift
+case notStartedScanBecausePINFormatInvalid
+```
